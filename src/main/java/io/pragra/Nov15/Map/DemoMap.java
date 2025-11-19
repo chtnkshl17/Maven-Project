@@ -1,9 +1,6 @@
 package io.pragra.Nov15.Map;
 
-import java.util.Collection;
-import java.util.HashMap;
-import java.util.Map;
-import java.util.Set;
+import java.util.*;
 
 public class DemoMap {
 
@@ -28,6 +25,12 @@ public class DemoMap {
         System.out.println(cities);
         Collection<Integer> temp = map.values();
         System.out.println(temp);
+
+        Set<Map.Entry<String, Integer>> entries = map.entrySet();
+
+        for (Map.Entry<String, Integer> entry : entries){
+            System.out.println(entry.getKey());
+        }
 
 
     }
